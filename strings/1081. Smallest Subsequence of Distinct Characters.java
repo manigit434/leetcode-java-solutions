@@ -3,7 +3,6 @@ class Solution {
         int[] count = new int[26];
         boolean[] inStack = new boolean[26];
         char[] chars = s.toCharArray();
-        
         // Count frequencies of each character
         for (char c : chars) {
             count[c - 'a']++;
